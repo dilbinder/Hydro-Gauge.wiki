@@ -25,9 +25,9 @@ What is arguably one of the worst things humans have done to the environment? Ge
 
 ![](https://github.com/dilbinder/Hydro-Gauge/blob/main/Team/Dilbinder%20Biography.jpg)
 
-**Strategy**
-https://www.solitudelakemanagement.com/
+**Strategy**:
+ https://www.solitudelakemanagement.com/
 
-**Slogan**
-Cleaner water for a better future
+**Slogan**:
+ Cleaner water for a better future
 
