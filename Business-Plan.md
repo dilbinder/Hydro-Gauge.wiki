@@ -29,3 +29,5 @@ What is arguably one of the worst things humans have done to the environment? Ge
 https://www.solitudelakemanagement.com/
 
 **Slogan**
+Cleaner water for a better future
+
