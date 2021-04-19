@@ -24,6 +24,7 @@ What is arguably one of the worst things humans have done to the environment? Ge
 **Team:** Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
 
 ![](https://github.com/dilbinder/Hydro-Gauge/blob/main/Team/Dilbinder%20Biography.jpg)
+![](https://github.com/dilbinder/Hydro-Gauge/blob/main/Team/Bio%20and%20Picture.jpg)
 
 **Strategy**:
  https://www.solitudelakemanagement.com/
