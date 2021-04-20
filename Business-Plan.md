@@ -14,12 +14,13 @@ The ocean produces over half of the world's oxygen and absorbs 50 times more car
 The purpose of keeping our oceans clean is to create a safer environment for marine animals and humans who choose to interact with the water in any form. What is arguably one of the worst things humans have done to the environment? General pollution. We want to catch this fast and as early as possible by eliminating the problem and catching other pollutants and chemicals as well. How can we make an impact? The best way to keep our ocean environment clean is by ensuring a more accurate and efficient form of testing for a resource we use in everyday life.
 
 **External Opportunities that exist**
-* Federal funding
-* Giving out prototypes to research centers.
-* Monterey bay college for researching
-* https://www.cleanupoil.com/
-* https://blog.marketresearch.com/12-global-water-treatment-companies-to-watch
-* https://www.suezwatertechnologies.com/expertise
+The best external opportunities Hydroguage can integrate with are conferences. Around the world, there are many conferences that focus on the environment whether that be with sustainability in general or with water treatment. In order to get Hydroguage out, we need to expose it to as many people interested as possible. Conferences like the UN conference on their section regarding environment and sustainability. This would be a huge goal to attend because the reach is so vast at the UN but it is a goal that would be farther up on the list. A more local conference like the Water Innovation Week held in San Francisco in March or another state like the Georgia Environmental Conference in August would be the perfect attainable reach for a smaller project. The more exposure Hydroguage gains by like-minded individuals, the more likely it will be to be used, funded, and expanded upon in the world. Our goal is to not only get people to invest in something that will save our future but to also get Hydroguage out there and working as soon as possible in order to begin the process of protecting the environment.
+
+As a team reaching out to even colleges in the area, like Monterey Bay College who helps fund research projects for water, would be a huge step in the right direction. EPA grants are an option as well to help put the project in a better financial spot. Both of these may not contain as much publicity but in order to make the product and produce it in a way that is helpful to society, we must gain the resources to do so. Nothing will move forward without the base to sustain it.
+
+Lastly, finding a company to co-fund the project or partner with it like Evoqua Water Technologies, which is one of the top five companies to filter water. With the combined technologies of detection and filtration, we can work together to form that better future. Even if they are unable to fund anything, just having them as a partner that would mention our name if they have anyone who is looking for detection technologies would be advantageous for Hydroguages future.
+
+The key is to get our product out there in as many different ways as possible. Exposure will drive Hydroguage into one of the leading companies to help make the environment.
 
 **Team:** Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it i relates to the formation of this startup tech company. Read this for more detailed discussion and example.
 
