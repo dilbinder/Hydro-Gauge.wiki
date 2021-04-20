@@ -2,6 +2,7 @@
 
 **Core Items -** Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
 
+At Hydro Gauge, we are to treat all employees with respect and equality. Harassment and bullying in any shape or form is unacceptable. We believe largely in honesty. We do not lie about or fabricate company information or mislead our customers from what we promise to deliver to them. Unethical practices are unethical and will not be tolerated in any shape or form. Above all, our goal is helping the environment. We are dedicated to monitoring the environment and helping to improve it for all the generations to come.
 
 **Board -** List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.
 
