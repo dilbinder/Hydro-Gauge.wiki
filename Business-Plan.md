@@ -27,6 +27,7 @@ The key is to get our product out there in as many different ways as possible. E
 
 ![](https://github.com/dilbinder/Hydro-Gauge/blob/main/Team/Dilbinder%20Biography.jpg)
 ![](https://github.com/dilbinder/Hydro-Gauge/blob/main/Team/Bio%20and%20Picture.jpg)
+![](https://github.com/dilbinder/Hydro-Gauge/blob/main/Team/Bio_Megan_.pdf)
 
 **Strategy**:
  https://www.solitudelakemanagement.com/
