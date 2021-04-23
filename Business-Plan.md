@@ -32,7 +32,9 @@ The key is to get our product out there in as many different ways as possible. E
 
 **Strategy**:
 
+Some milestones we hope to achieve: in the first year, we will also be focusing on getting funding and building and improving our product. We hope to have a working prototype in approximately a year and a half to two half. We will then be focused on networking to grow our company and get noticed. In the third year, we hope to implement our product, and reach out to organizations that would use our product.
 
+SOLitude Lake Management is an environmental conservation company that has been cleaning lakes and small bodies of water since 1989. Their main goal is to preserve natural resources and are mainly focused on lakes, ponds, and fisheries. Their companies treat lakes with toxic algae blooms and clear natural debris like fallen trees, roots, rocks, etc. SOLitude Lake Management markets toward private businesses and residences that own the ponds and fisheries and most likely cities that are in charge of the upkeep of lakes. 
 
 **Slogan**:
  Cleaner water for a better future
