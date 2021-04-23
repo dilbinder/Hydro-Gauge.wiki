@@ -2,6 +2,7 @@
 
 **Priorities-** Give which experiment/hypothesis you will test first --as it is a high priority
 
+
 In order to test Hydroguage we will be using both in lab experiments and real world applications. Our first step with creating a prototype will be to use reusable and/or recycled metal in order to make the object as eco friendly as possible. We can find these by looking at companies that recycle and possibly connecting with them as a partnership to make it more easily accessible in the future. Creating the program will be done either by attempting to access a school lab that would be interested in funding the project so that we may use their programs or by hiring our own programmer. Either way we will be seeking outside work to help us create a prototype in an efficient way.
 
 One way to allow the future consumers to be a part of the project would be to ask possible funders if they have someone in their department that would be willing to assist alongside our people in order to efficiently create a product. Having outside help from investors would give us different inputs while also keeping us on our toes. Since we have something that will help the environment, I believe we can reach out to schools also and ask if we could have some students work alongside as a project. Engaging a wide audience of possible future engineers or environment advocates would create a good social network for us.
