@@ -1,3 +1,1 @@
-**URL:** 
-
-https://www.youtube.com/watch?v=gNFucbhXaWU
+**URL:** https://www.youtube.com/watch?v=gNFucbhXaWU
